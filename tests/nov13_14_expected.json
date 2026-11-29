@@ -157,6 +157,10 @@
     "2026-11-28": {
       "web_sha256": "709e9c1a4583bb59b3cb13cd44e503e1c36cae1f592dac434ada14d56e24c758",
       "output_sha256": "488de03b883620a65e413063569bf33830b33c42ad4b449d7d85a925b21d6bcc"
+    },
+    "2026-11-29": {
+      "web_sha256": "a8d78d3daea49df88bef0f1134705345a47570ce86fd4af0a22c0a0bf15a1ca5",
+      "output_sha256": "0f01bcb6f06dddbe4df7b6c944d27a7b112c533ad9eceac719f6bdd1c1c557d8"
     }
   },
   "locks": {
@@ -268,6 +272,9 @@
     "docs/nov28-2026/approved-content.json",
     "docs/nov28-2026/approved-web-source.txt",
     "docs/nov28-2026/old-rows.json",
+    "docs/nov29-2026/approved-content.json",
+    "docs/nov29-2026/approved-web-source.txt",
+    "docs/nov29-2026/old-rows.json",
     "editions/2026-11-12.html",
     "editions/2026-11-13.html",
     "editions/2026-11-14.html",
@@ -284,6 +291,7 @@
     "editions/2026-11-26.html",
     "editions/2026-11-27.html",
     "editions/2026-11-28.html",
+    "editions/2026-11-29.html",
     "index.html",
     "tests/nov13_14_expected.json",
     "tests/nov15_expected.json",
@@ -311,6 +319,8 @@
     "tests/nov27_maintenance.json",
     "tests/nov28_compat.py",
     "tests/nov28_maintenance.json",
+    "tests/nov29_compat.py",
+    "tests/nov29_maintenance.json",
     "tests/test_archive_repair.py",
     "tests/test_daily19_site.py",
     "tests/test_daily20_site.py",
@@ -322,6 +332,7 @@
     "tests/test_daily26_site.py",
     "tests/test_daily27_site.py",
     "tests/test_daily28_site.py",
+    "tests/test_daily29_site.py",
     "tests/test_nov10_cpi_revision.py",
     "tests/test_nov10_site.py",
     "tests/test_nov13_14_site.py",
@@ -331,15 +342,15 @@
     "tests/test_site.py"
   ],
   "latest_headlines": [
-    "Wall Street Posts Its Best Week Since April 2025",
-    "OpenAI Countersues Apple Over Trade Secrets",
-    "New Car Prices Hit a Record as Reliability Slips",
-    "An Explosion Beside an Afghan School Kills Seven, Officials Say",
-    "What Spain's Snap Election Could Change"
+    "Storms Threaten Holiday Trips Home",
+    "Regulators Seize United Fidelity Bank in Biggest Failure Since 2024",
+    "A Magnitude 5 Earthquake Rattles Los Angeles",
+    "Duterte's Crimes Against Humanity Trial Opens Monday",
+    "Why Cheaper Oil May Not Last"
   ],
   "migrated_test_hashes": {
-    "tests/test_site.py": "dcac9a970bdd8e95d24561bd9aeab643ecb220507b7b77f56b03efcb2f837907",
-    "tests/test_archive_repair.py": "a198ef85048cb103257679d46ef54eed031b8ac46c7495cb39b6b5ae6bb4d0b1"
+    "tests/test_site.py": "489c786643bb87359c6de5fcda8cbf71d1701f5e1b5bc1efff7bbd2e7fa7fd43",
+    "tests/test_archive_repair.py": "5f6235b1cef268eba38c485fc835815ffca755ef4639dae436bc1cd27ee470da"
   },
   "photo_metadata_correction": {
     "2026-11-13": {
