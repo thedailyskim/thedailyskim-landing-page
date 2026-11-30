@@ -161,6 +161,10 @@
     "2026-11-29": {
       "web_sha256": "a8d78d3daea49df88bef0f1134705345a47570ce86fd4af0a22c0a0bf15a1ca5",
       "output_sha256": "0f01bcb6f06dddbe4df7b6c944d27a7b112c533ad9eceac719f6bdd1c1c557d8"
+    },
+    "2026-11-30": {
+      "web_sha256": "0ad782139f58eaa14f6eca57cfa75edfeb231d5514fa33e96da29dbca4f5c4e0",
+      "output_sha256": "eaf994e97d29cc4f41da0d546b5c2c3e3e286bdf3c10b2e21f14800531c4fcac"
     }
   },
   "locks": {
@@ -275,6 +279,9 @@
     "docs/nov29-2026/approved-content.json",
     "docs/nov29-2026/approved-web-source.txt",
     "docs/nov29-2026/old-rows.json",
+    "docs/nov30-2026/approved-content.json",
+    "docs/nov30-2026/approved-web-source.txt",
+    "docs/nov30-2026/old-rows.json",
     "editions/2026-11-12.html",
     "editions/2026-11-13.html",
     "editions/2026-11-14.html",
@@ -292,6 +299,7 @@
     "editions/2026-11-27.html",
     "editions/2026-11-28.html",
     "editions/2026-11-29.html",
+    "editions/2026-11-30.html",
     "index.html",
     "tests/nov13_14_expected.json",
     "tests/nov15_expected.json",
@@ -321,6 +329,8 @@
     "tests/nov28_maintenance.json",
     "tests/nov29_compat.py",
     "tests/nov29_maintenance.json",
+    "tests/nov30_compat.py",
+    "tests/nov30_maintenance.json",
     "tests/test_archive_repair.py",
     "tests/test_daily19_site.py",
     "tests/test_daily20_site.py",
@@ -333,6 +343,7 @@
     "tests/test_daily27_site.py",
     "tests/test_daily28_site.py",
     "tests/test_daily29_site.py",
+    "tests/test_daily30_site.py",
     "tests/test_nov10_cpi_revision.py",
     "tests/test_nov10_site.py",
     "tests/test_nov13_14_site.py",
@@ -342,15 +353,15 @@
     "tests/test_site.py"
   ],
   "latest_headlines": [
-    "Storms Threaten Holiday Trips Home",
-    "Regulators Seize United Fidelity Bank in Biggest Failure Since 2024",
-    "A Magnitude 5 Earthquake Rattles Los Angeles",
-    "Duterte's Crimes Against Humanity Trial Opens Monday",
-    "Why Cheaper Oil May Not Last"
+    "A Federal Ban on Hemp THC Drinks and Gummies Nears",
+    "Spain Votes Out Sanchez as the Right Wins a Majority",
+    "A School Bus Plunges Into a Ravine in Myanmar, Killing 24",
+    "Iran Says Its Offer to Reopen Hormuz in Two Days Still Stands",
+    "What Nvidia Chief Jensen Huang Faces in Congress This Week"
   ],
   "migrated_test_hashes": {
-    "tests/test_site.py": "489c786643bb87359c6de5fcda8cbf71d1701f5e1b5bc1efff7bbd2e7fa7fd43",
-    "tests/test_archive_repair.py": "5f6235b1cef268eba38c485fc835815ffca755ef4639dae436bc1cd27ee470da"
+    "tests/test_site.py": "1e9d6254a7e6a20bbe20221d27d84601d77a1f35e69e1818684db154df04c7d9",
+    "tests/test_archive_repair.py": "3566e18245940287870205a1d6e8f2234dff3dcb92a416dcdce72292f8b70383"
   },
   "photo_metadata_correction": {
     "2026-11-13": {
