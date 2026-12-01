@@ -1,0 +1,150 @@
+{
+  "title": "Flu Surges Early. A Router Clash Grounded Flights. Democrats Pick a Leader.",
+  "subject": "Flu Surges Early. A Router Clash Grounded Flights. Democrats Pick a Leader.",
+  "preview_text": "Flu hospitalizations climb before the holidays, a contractor explains the ground stop and Kim meets Xi.",
+  "description": "Flu climbs early, a router clash explains the Nov. 13 ground stop, Kim visits Beijing and Anthropic tests encryption.",
+  "contents_extra": "Schumer vs. Van Hollen, trivia and your poll",
+  "stories": [
+    {
+      "topic": "flu-season-early-hospitalizations-climb-cdc-dec01",
+      "title": "Flu Hospitalizations Climb Early as Holiday Travel Begins",
+      "region": "us",
+      "photo": {
+        "image_url": "https://images.unsplash.com/photo-1585435557343-3b092031a831?fm=jpg&fit=crop&w=1280&h=720&q=85",
+        "original_url": "https://unsplash.com/photos/e8YFkjN2CzY",
+        "alt": "Pills, a thermometer and a face mask; file photo.",
+        "verified": true
+      },
+      "paragraphs": [
+        "<a href=\"https://www.nbcnews.com/health/health-news/flu-cases-rising-2026-explained-rcna612041\">Flu cases are high or very high in 16 states, and hospitalizations keep climbing, particularly in the South</a>, NBC News reports. The season started early, driven by a mutated H1N1 virus.",
+        "<a href=\"https://www.cdc.gov/fluview/surveillance/2026-week-46.html\">The CDC says 13,682 patients were admitted with flu in the week ending Nov. 21</a>. It estimates at least 61,000 flu hospitalizations and 3,400 deaths so far this season. The CDC still rates severity as low."
+      ]
+    },
+    {
+      "topic": "faa-ground-stop-l3harris-router-incompatibility-dec01",
+      "title": "Contractor Blames Clashing Routers for the Nationwide Ground Stop",
+      "region": "us",
+      "photo": {
+        "image_url": "https://images.unsplash.com/photo-1772466104938-d9e6b6197cdb?fm=jpg&fit=crop&w=1280&h=720&q=85",
+        "original_url": "https://unsplash.com/photos/ks8cTegHAUU",
+        "alt": "A traveler near airport information boards; file photo.",
+        "verified": true
+      },
+      "paragraphs": [
+        "<a href=\"https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html\">An incompatibility between two types of network routers triggered the Nov. 13 nationwide ground stop, L3Harris Technologies said Monday</a>, CNBC reports. About 18,000 flights were disrupted, according to FlightAware.",
+        "<a href=\"https://apnews.com/article/ground-stop-faa-bedford-duffy-f2aaaa3cde2fe6af57298ee59b9bd686\">L3Harris said it has asked the router maker to modify its software to prevent a repeat</a>, AP reports. FAA chief Bryan Bedford is scheduled to appear Tuesday before the House Transportation and Infrastructure Committee."
+      ]
+    },
+    {
+      "topic": "kim-jong-un-arrives-beijing-first-state-visit-xi-dec01",
+      "title": "Kim Jong Un Arrives in Beijing for Talks With Xi",
+      "region": "world",
+      "photo": {
+        "image_url": "https://images.unsplash.com/photo-1701571398927-e6b1919390d0?fm=jpg&fit=crop&w=1280&h=720&q=85",
+        "original_url": "https://unsplash.com/photos/fgCtoz4t6Lg",
+        "alt": "Skyscrapers in Beijing; file photo.",
+        "verified": true
+      },
+      "paragraphs": [
+        "<a href=\"https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927\">Kim Jong Un arrived in Beijing on Tuesday for his first full state visit to China</a>, NBC News reports. He traveled more than 20 hours by armored train and is expected to stay until Thursday.",
+        "<a href=\"https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit\">Kim is accompanied by Foreign Minister Choe Son Hui and other senior officials, KCNA reported</a>, Al Jazeera says. NBC News reports Beijing wants a role in brokering any new Kim meeting with President Trump."
+      ]
+    },
+    {
+      "topic": "anthropic-lattice-encryption-theoretical-attack-dec01",
+      "title": "Anthropic Says AI Found a Theoretical Way to Crack Encryption",
+      "region": "us",
+      "photo": {
+        "image_url": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?fm=jpg&fit=crop&w=1280&h=720&q=85",
+        "original_url": "https://unsplash.com/photos/cX8kNl8X0Ys",
+        "alt": "A padlock and keys on a keyboard; file photo.",
+        "verified": true
+      },
+      "paragraphs": [
+        "<a href=\"https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/\">Anthropic said Monday its AI models identified a new theoretical method to crack math problems used for encryption</a>, CBS News reports. The company said the results have no practical consequences for today's security systems.",
+        "<a href=\"https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc\">Anthropic said the findings lowered its long-term confidence in structured lattices, a basis of post-quantum cryptography</a>, Al Jazeera reports. It said it shared the results with experts and the US government first."
+      ]
+    }
+  ],
+  "deep_dive": {
+    "topic": "senate-democrats-leader-vote-schumer-van-hollen-dec01",
+    "title": "Schumer or Van Hollen: Senate Democrats Choose a Leader",
+    "region": "us",
+    "photo": {
+      "image_url": "https://images.unsplash.com/photo-1783421474398-278bf65e4c83?fm=jpg&fit=crop&w=1280&h=720&q=85",
+      "original_url": "https://unsplash.com/photos/Wot8sYJExrM",
+      "alt": "Top of the US Capitol dome; file photo.",
+      "verified": true
+    },
+    "paragraphs": [
+      "<strong>What happened.</strong> <a href=\"https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891\">Senate Democrats will meet privately Tuesday morning to choose their majority leader for the next two years</a>, NBC News reports. Sen. Chris Van Hollen of Maryland is challenging Chuck Schumer of New York. The winner needs a simple majority in a secret ballot, and newly elected members can vote.",
+      "<strong>Why it matters.</strong> <a href=\"https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/\">CBS News calls it the first contested election for Senate Democratic leader in decades</a>. Democrats flipped nine Senate seats in the midterms and will hold the majority. NBC News says the margin will matter, because significant defections could raise questions about Schumer's command of the caucus.",
+      "<strong>What each side says.</strong> \"We got the votes,\" Schumer told NBC News before the Thanksgiving recess. <a href=\"https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604\">Van Hollen has said the midterm results showed voters want a new generation of leadership</a>, ABC News reports. CBS News says Van Hollen has public support from six Democratic colleagues, including Bernie Sanders.",
+      "<strong>What comes next.</strong> Schumer remains the favorite, according to NBC News and CBS News. Van Hollen said Monday that everyone needs to come together for the good of the caucus, win or lose. <a href=\"https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891\">The leader will navigate divided government, with President Trump still holding a veto pen</a>, NBC News reports."
+    ]
+  },
+  "briefing": {
+    "World view": [
+      "<strong>UN cites likely war crimes in Lebanon.</strong> The UN rights office accused Israel of likely war crimes and crimes against humanity and demanded investigations; <a href=\"https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026\">Al Jazeera reports</a>.",
+      "<strong>Missiles aimed at Riyadh.</strong> The Saudi-led coalition said it intercepted Houthi cruise missiles and drones fired toward the Riyadh area; <a href=\"https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html\">CNBC reports</a>.",
+      "<strong>Another deadly boat strike.</strong> The US military said it blew up a boat accused of smuggling drugs in the Caribbean, killing six people; <a href=\"https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea\">Al Jazeera reports</a>.",
+      "<strong>Estonia shuts its Russian border.</strong> All road and pedestrian crossings along the 210-mile border closed Monday for at least six months; <a href=\"https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926\">NBC News reports</a>."
+    ],
+    "Need to know": [
+      "<strong>Fort Hood execution paused.</strong> A federal judge halted Nidal Hasan's firing squad execution, and the Justice Department said it had already appealed; <a href=\"https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/\">CBS News reports</a>.",
+      "<strong>A new acting FDA chief.</strong> Dr. Sara Brenner, who has ties to Health Secretary Robert F. Kennedy Jr., will lead the agency temporarily; <a href=\"https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/\">CBS News reports</a>.",
+      "<strong>Ebola deaths pass 6,000 in Congo.</strong> The outbreak in eastern Congo has killed more than 6,000 people as health workers face attacks, government data show; <a href=\"https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response\">AP reports via PBS</a>.",
+      "<strong>Military families' doctor list is flawed.</strong> A watchdog found the Tricare provider directory serving millions of families is inaccurate; <a href=\"https://www.nbcnews.com/news/military/tricare-errors-doctors-list-harder-military-families-healthcare-rcna611976\">NBC News reports</a>."
+    ],
+    "Money & markets": [
+      "<strong>South Korea's exports double.</strong> November exports rose 100.2% from a year earlier to a record $121.64 billion as chip shipments surged; <a href=\"https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html\">CNBC reports</a>.",
+      "<strong>Euro zone inflation eases.</strong> Prices rose 3.7% in November, down from 4% in October, Eurostat said Tuesday; <a href=\"https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html\">CNBC reports</a>.",
+      "<strong>Tata's board backs an IPO.</strong> The board of Jaguar owner Tata Sons approved a plan to list the company, though legal and regulatory hurdles remain; <a href=\"https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html\">CNBC reports</a>.",
+      "<strong>Medicare deadline nears.</strong> Open enrollment for 2027 coverage runs through Dec. 7, so beneficiaries should check plan changes; <a href=\"https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html\">CNBC reports</a>."
+    ],
+    "Future frontiers": [
+      "<strong>China curbs robot exports.</strong> Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots; <a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\">CNBC reports</a>.",
+      "<strong>Xpeng opens its chips to rivals.</strong> The EV maker says its own Turing chip powers every car it sells and will be offered to partners; <a href=\"https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html\">CNBC reports</a>.",
+      "<strong>Canada reports a network intrusion.</strong> The government said it detected unauthorized activity in its networks over several weeks, apparently involving AI tools; <a href=\"https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113\">NBC News reports</a>.",
+      "<strong>SAT accounts hacked.</strong> The College Board said its systems were breached with \"sophisticated AI tools\"; <a href=\"https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked\">AP reports via PBS</a>."
+    ],
+    "The score": [
+      "<strong>Panthers roll the Bucs.</strong> Chuba Hubbard ran for 198 yards and three touchdowns in Carolina's Monday night win in Tampa; <a href=\"https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12\">ESPN reports</a>.",
+      "<strong>Haloti Ngata dies at 42.</strong> The former Baltimore Ravens Pro Bowl defensive tackle has died, according to his agent; <a href=\"https://www.espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42\">ESPN reports</a>.",
+      "<strong>Guilty plea in Gaudreau deaths.</strong> The driver charged with killing Johnny and Matthew Gaudreau pleaded guilty to two counts of vehicular homicide; <a href=\"https://www.espn.com/nhl/story/_/id/50648806/man-charged-death-gaudreau-brothers-pleads-guilty\">ESPN reports</a>.",
+      "<strong>Sindarov leads the chess world final.</strong> The Uzbek challenger is up 4-2 on champion Gukesh Dommaraju after winning game six; <a href=\"https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship\">Al Jazeera reports</a>."
+    ],
+    "Life & culture": [
+      "<strong>Famed coroner Thomas Noguchi dies.</strong> He performed autopsies after the deaths of Marilyn Monroe and Robert F. Kennedy; he was 99; <a href=\"https://www.pbs.org/newshour/nation/thomas-noguchi-coroner-who-probed-deaths-of-marilyn-monroe-rfk-and-other-stars-dies-at-99\">AP reports via PBS</a>.",
+      "<strong>Netflix starts a film label.</strong> Former Warner Bros. film chiefs Pam Abdy and Mike De Luca will produce five films a year; <a href=\"https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html\">CNBC reports</a>.",
+      "<strong>Quebec lawmakers skip the oath.</strong> A court ruled they can, for now, take seats without swearing allegiance to King Charles III; <a href=\"https://www.pbs.org/newshour/world/quebec-court-ruling-allows-lawmakers-to-skip-swearing-allegiance-to-king-charles-iii\">AP reports via PBS</a>.",
+      "<strong>Nevis weighs a Bitcoin deal.</strong> The tiny Caribbean island is mulling a $1 billion development deal as its citizenship program ends; <a href=\"https://www.pbs.org/newshour/world/tiny-caribbean-island-turns-to-belgian-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends\">AP reports via PBS</a>."
+    ]
+  },
+  "trivia": {
+    "question": "How many patients does the CDC say were admitted with flu in the week ending Nov. 21?",
+    "options": [
+      "3,400",
+      "8,200",
+      "13,682",
+      "61,000"
+    ],
+    "correct_letter": "C",
+    "explanation": "C. 13,682. <a href=\"https://www.cdc.gov/fluview/surveillance/2026-week-46.html\">The CDC reports 13,682 flu hospital admissions that week</a>."
+  },
+  "poll": {
+    "question": "Have you gotten a flu shot this season?",
+    "slug": "dec01-2026-flu-shot"
+  },
+  "qa_notes": {
+    "status": "LOCAL_VERIFIED_EDITORIAL_INPUTS_ONLY; parent review and release required",
+    "unresolved_points": [
+      "NBC says 16 states high/very high; CDC page shows 17 jurisdictions; each attributed to its own source, not mixed.",
+      "Schumer age differs (NBC 75, CBS 76); age omitted.",
+      "Bedford hearing and Democratic leader vote are Tuesday events, future tense; parent should recheck if vote result lands before send.",
+      "ISM Manufacturing PMI 10:00 ET not cited."
+    ],
+    "photo_review": "Original Unsplash pages opened by browser; license text captured; JPEGs viewed. Two Tiananmen candidates rejected (Mao portrait)."
+  },
+  "date_line": "Tuesday, December 1, 2026 · 6 min read"
+}
