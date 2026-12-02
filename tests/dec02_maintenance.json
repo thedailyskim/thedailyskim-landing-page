@@ -1,7 +1,7 @@
 {
  "brand": "daily",
- "source_sha256": "9aa231220ea56f2328c2a138e57b12a5a94353522fc3854168b34baa4afb1fb6",
- "content_sha256": "d3c24015203d295da23d24483370de3f71901c2a44504200d65a48758135901f",
+ "source_sha256": "6629360dbe325ef3b8975f5971ad947053e5f3ff16cad181473289f62cb9ba29",
+ "content_sha256": "3731476b2ef1fb9cee8be556c55327a60ca4531da695c221fab53d3d0a2868cd",
  "lead_photo": "https://images.unsplash.com/photo-1601780998888-0bfe1f4ca675?fm=jpg&fit=crop&w=1280&h=720&q=80",
  "base_hashes": {
   "CNAME": "3e18d9a8fca9528065f3db172cfcc9c8b82d262ba2aa2cee94d5b11b27a82678",

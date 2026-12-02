@@ -171,8 +171,8 @@
       "output_sha256": "1c347da3ef833b0b6c9fe9b88cb4dffafdb96ef763d845a77df9d1f24838e5ef"
     },
     "2026-12-02": {
-      "web_sha256": "9aa231220ea56f2328c2a138e57b12a5a94353522fc3854168b34baa4afb1fb6",
-      "output_sha256": "b9978ba43cbf81723dbd2a366efa45e833c47570880b87098fee02a5f76ed0d3"
+      "web_sha256": "6629360dbe325ef3b8975f5971ad947053e5f3ff16cad181473289f62cb9ba29",
+      "output_sha256": "86707d84ace8c4b419646930e1ed11804962522a4842058e7617e8b02ef4b735"
     }
   },
   "locks": {
