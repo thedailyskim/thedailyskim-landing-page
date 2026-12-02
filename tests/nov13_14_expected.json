@@ -169,6 +169,10 @@
     "2026-12-01": {
       "web_sha256": "51548ea0fe8ee9de4a4bba2689b8db84f1abd85021c174bcf5a6337c35af6116",
       "output_sha256": "1c347da3ef833b0b6c9fe9b88cb4dffafdb96ef763d845a77df9d1f24838e5ef"
+    },
+    "2026-12-02": {
+      "web_sha256": "9aa231220ea56f2328c2a138e57b12a5a94353522fc3854168b34baa4afb1fb6",
+      "output_sha256": "b9978ba43cbf81723dbd2a366efa45e833c47570880b87098fee02a5f76ed0d3"
     }
   },
   "locks": {
@@ -247,6 +251,9 @@
     "docs/dec01-2026/approved-content.json",
     "docs/dec01-2026/approved-web-source.txt",
     "docs/dec01-2026/old-rows.json",
+    "docs/dec02-2026/approved-content.json",
+    "docs/dec02-2026/approved-web-source.txt",
+    "docs/dec02-2026/old-rows.json",
     "docs/nov16-2026/approved-content.json",
     "docs/nov16-2026/approved-web-source.txt",
     "docs/nov16-2026/old-rows.json",
@@ -308,9 +315,12 @@
     "editions/2026-11-29.html",
     "editions/2026-11-30.html",
     "editions/2026-12-01.html",
+    "editions/2026-12-02.html",
     "index.html",
     "tests/dec01_compat.py",
     "tests/dec01_maintenance.json",
+    "tests/dec02_compat.py",
+    "tests/dec02_maintenance.json",
     "tests/nov13_14_expected.json",
     "tests/nov15_expected.json",
     "tests/nov16_compat.py",
@@ -355,6 +365,7 @@
     "tests/test_daily29_site.py",
     "tests/test_daily30_site.py",
     "tests/test_dailydec01_site.py",
+    "tests/test_dailydec02_site.py",
     "tests/test_nov10_cpi_revision.py",
     "tests/test_nov10_site.py",
     "tests/test_nov13_14_site.py",
@@ -364,15 +375,15 @@
     "tests/test_site.py"
   ],
   "latest_headlines": [
-    "Flu Hospitalizations Climb Early as Holiday Travel Begins",
-    "Contractor Blames Clashing Routers for the Nationwide Ground Stop",
-    "Kim Jong Un Arrives in Beijing for Talks With Xi",
-    "Anthropic Says AI Found a Theoretical Way to Crack Encryption",
-    "Schumer or Van Hollen: Senate Democrats Choose a Leader"
+    "Warren Buffett, the Oracle of Omaha, Dies at 96",
+    "A Monster Storm Floods Southern California Roads and Homes",
+    "Baseball Owners Lock Out Players in a Fight Over a Salary Cap",
+    "Lawmakers Say Jensen Huang Admitted Some Nvidia Chips Reached China",
+    "The Supreme Court Weighs Whether States Can Ban AR-15 Rifles"
   ],
   "migrated_test_hashes": {
-    "tests/test_site.py": "aafb04f2de450d6a322c0730c3c61f32270c817dae63fb665a0c7ea226488ede",
-    "tests/test_archive_repair.py": "584d2e39ecf5872d3f17e13293153d57dcc30f1b71b9b8d23627d84bb7a1547a"
+    "tests/test_site.py": "23c5852f59a39a107227c8d865f49c861c6a0ff1488e2737a8d11376f290ea58",
+    "tests/test_archive_repair.py": "68bba1307b61c538a5b7d6834fb70cb21a78bd74a6cb849267ae7724237b71e1"
   },
   "photo_metadata_correction": {
     "2026-11-13": {

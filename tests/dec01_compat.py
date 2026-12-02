@@ -4,6 +4,8 @@ import json
 R=Path(__file__).resolve().parents[1]
 L=json.loads((R/"tests/dec01_maintenance.json").read_text())
 def restore_dec01(text,name):
+ from dec02_compat import restore_dec02
+ text=restore_dec02(text,name)
  for p in reversed(L["pages"].get(name,[])):
   if text.count(p["after"])==1:text=text.replace(p["after"],p["before"],1)
   else:assert text.count(p["before"])==1,(name,"unapproved Dec01 maintenance bytes")
