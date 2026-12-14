@@ -49,8 +49,8 @@ h2{font-size:34px;letter-spacing:-1px;margin:0;font-weight:600}.head p{margin:0;
 .card .cover.has-img{padding:0}
 .cbody{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
 .meta{font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin:0 0 8px}
-.card h3{font-size:18px;line-height:1.3;margin:0 0 12px}.card h3 .hl{display:block;margin:0 0 8px}.card h3 .hl:last-child{margin:0}
-.card p{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 18px;flex:1}
+.card h3{font-size:18px;line-height:1.3;margin:0 0 12px;min-height:95px}.card h3 .hl{display:block;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card h3 .hl:last-child{margin:0}
+.card p{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 18px;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .read{font-size:14px;font-weight:700;color:var(--blue)}
 .about{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start;border-top:1px solid var(--line)}
 .about p{font-size:17px;color:var(--muted);margin:0 0 14px}.about p strong{color:var(--ink)}
@@ -69,7 +69,7 @@ h2{font-size:34px;letter-spacing:-1px;margin:0;font-weight:600}.head p{margin:0;
 .hero{padding:44px 0 36px}h1{font-size:46px;letter-spacing:-1.6px}.sub{font-size:17px}
 .row{flex-direction:column}.row button{padding:15px}
 section.block{padding:44px 0}.head{display:block}.head p{margin-top:6px}h2{font-size:28px}
-.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:16px}.final h2{font-size:31px}}
+.grid{grid-template-columns:1fr}.card h3{min-height:auto}.about{grid-template-columns:1fr;gap:16px}.final h2{font-size:31px}}
 @media(max-width:360px){h1{font-size:38px}.btn{padding:10px 12px;font-size:13px}.wrap{width:calc(100% - 28px)}}
 :root{--head:Skim,"Helvetica Neue",Arial,sans-serif;--body:Arial,Helvetica,sans-serif}
 .switcher{background:#fff;border-bottom:1px solid var(--line)}
