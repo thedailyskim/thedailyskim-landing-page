@@ -1,0 +1,22 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27658818,
+  "status": "completed",
+  "send_at": "2026-12-15T16:46:24Z",
+  "stats_status": "completed",
+  "progress": 100.0,
+  "recipients": 1433,
+  "source_sha256": "2b33caefa8ef053a61c3fc7cb2c07ec748c91b83ff5fff504f2235dc6dc7cb06",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1653234816688-f9a407a4ab0b?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/a-european-flag-flying-in-front-of-a-brick-building-Ks0wYL0QxdE",
+    "evidence": "Previously verified original Unsplash photograph and license: docs/nov19-2026/approved-content.json, story eu-commission-proposes-45-billion-euro-ukraine-loan-2027-nov18. Reused as explicitly labelled illustrative file photo. Original page recheck on Dec16 met Unsplash browser check; no license change asserted."
+  },
+  "adaptations": [
+    "Email inline typography removed in favor of existing website classes; fixed website header/footer/forms unchanged.",
+    "Em dashes converted to ordinary hyphens per Cio; all editorial text/links otherwise preserved.",
+    "No trivia/poll exists in sent source; navigation points to On This Day instead.",
+    "Only Dec15 latest confirmed edition updated; no historical backfill or ESP writes."
+  ]
+}
