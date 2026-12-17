@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27702990,
+  "status": "completed",
+  "send_at": "2026-12-17T14:30:00Z",
+  "published_at": "2026-12-17T14:30:13Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 2725,
+  "source_sha256": "80c1871e2dab939da63d81524e11f6f00fa3a35a79ec1d7b5a76dca0b0593211",
+  "content_digest": "sha256:4a00c04dda9e0b5d0d88005edaf3470fcdbedf81cfcc7af6d60895f6f4f2320b",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1636648522095-e0d35d28faf5?auto=format&fit=crop&w=1136&h=639&q=85",
+    "original_url": "https://unsplash.com/photos/a-view-of-the-white-house-from-across-the-field-cB2k8ZB12y8",
+    "photographer": "J. Amill Santiago",
+    "license_verified": true,
+    "evidence": "All five original photo pages and https://unsplash.com/license read in browser Dec17; screenshots and full text saved in private tds-dec17/photo-evidence.json. Each explicitly states Free to use under the Unsplash License. Exact sent crops visually inspected."
+  },
+  "adaptations": [
+    "Email tables/styles replaced with established web classes; every paragraph, section, source link and all five sent photographs retained.",
+    "Em dashes converted to ordinary hyphens per Cio. Email-only logo duplicated in website header is omitted.",
+    "Source trivia and its answer retained without inventing an answer key. Reply-to-email poll prompt retained as static sent text; no website vote fabricated and no forms submitted.",
+    "Dec16 broadcast 27680892 remains draft, send_at/published_at null, progress 0. No Dec16 page exists; previous/next navigation joins Dec15 and Dec17."
+  ]
+}
