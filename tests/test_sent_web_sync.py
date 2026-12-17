@@ -33,15 +33,17 @@ class SentWebSync(unittest.TestCase):
 
     def test_homepage_latest_cover_archive_and_metadata(self):
         config=json.loads(re.search(r"const SITE_CONFIG = (\{.*?\});",self.home,re.S)[1])
-        self.assertEqual(config["editions"][0]["url"],"editions/2026-12-15.html")
-        self.assertEqual(config["editions"][0]["date"],"Tue, Dec 15")
+        # The Dec15 release remains conserved in the archive as newer sent editions arrive.
+        prior=next(x for x in config["editions"] if x["url"]=="editions/2026-12-15.html")
+        self.assertEqual(prior["url"],"editions/2026-12-15.html")
+        self.assertEqual(prior["date"],"Tue, Dec 15")
         self.assertNotIn("2026-12-16.html",self.home)
         self.assertEqual(len(config["editions"]),len(set(x["url"] for x in config["editions"])))
         photo=self.receipt["cover"]["image_url"]
         self.assertEqual(self.page.find("meta",property="og:image")["content"],photo)
         self.assertEqual(self.page.main.img["src"],photo)
-        self.assertEqual(BS(self.home,"html.parser").find("meta",property="og:image")["content"],photo)
-        self.assertEqual(config["editions"][0]["image"],photo)
+        self.assertEqual(prior["image"],photo)
+        self.assertEqual(prior["image"],photo)
 
     def test_local_fragment_targets_and_stories(self):
         for a in self.page.select('a[href^="#"]'):

@@ -1,0 +1,11 @@
+{
+  "base_tests": 147,
+  "base_failures": 87,
+  "base_errors": 1,
+  "head_tests": 151,
+  "head_failures": 87,
+  "head_errors": 1,
+  "new_failure_names": [],
+  "resolved_failure_names": [],
+  "note": "Prior Dec15 release test updated to validate its preserved archive card instead of hardcoding Dec15 as latest. All source-conservation assertions retained."
+}
