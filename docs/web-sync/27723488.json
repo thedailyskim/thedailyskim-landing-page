@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27723488,
+  "status": "completed",
+  "send_at": "2026-12-18T14:00:00Z",
+  "published_at": "2026-12-18T14:06:46Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 2819,
+  "source_sha256": "e64bc2db75ac71f3d5217f691ca21eda7eb38af76aabba5a222d4c8fb3a8edd7",
+  "content_digest": "sha256:1f6d6b388e7a9ee308d40622b5a3b53aca421c765b87dcaf9983ac24c892bdfc",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1716068106579-c1b9c029facf?auto=format&fit=crop&w=1200&h=675&q=85",
+    "original_url": "https://unsplash.com/photos/a-view-of-a-football-field-in-a-city-Juzqxc8MwtU",
+    "photographer": "Zoshua Colah",
+    "license_verified": true,
+    "evidence": "All five original photo pages and https://unsplash.com/license read in browser Dec18; screenshots and full text saved in private tds-dec18/photo-evidence.json. Each explicitly states Free to use under the Unsplash License."
+  },
+  "adaptations": [
+    "Email tables/styles replaced with established web classes; every paragraph, section, source link and all five sent photographs retained.",
+    "Em dashes converted to ordinary hyphens per Cio. Email-only logo duplicated in website header is omitted.",
+    "Source trivia and its answer retained without inventing an answer key. Reply-to-email poll prompt retained as static sent text; no website vote fabricated and no forms submitted.",
+    "Dec16 broadcast 27680892 remains draft, send_at/published_at null, progress 0. No Dec16 page exists; previous/next navigation now joins Dec17 and Dec18."
+  ]
+}
