@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27742174,
+  "status": "completed",
+  "send_at": "2026-12-19T14:00:00Z",
+  "published_at": "2026-12-19T14:02:42Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 2920,
+  "source_sha256": "609570fcb7164964637902e5b7afd7a18cfcbf3ab9d23200c46026580400cf64",
+  "content_digest": "sha256:bea99c05b4cebb3e177d3c885fdc3d0337f788ddb476c173d34bb9d5ec3865f3",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1569183091618-4d8356108398?auto=format&fit=crop&w=1200&h=675&q=85",
+    "original_url": "https://unsplash.com/photos/person-holding-smartphone-lBbnH-gtm-k",
+    "photographer": "Aaditya Ailawadhi",
+    "license_verified": true,
+    "evidence": "All five original photo pages and https://unsplash.com/license read in browser Dec19; screenshots and full text saved in private tds-dec19/photo-evidence.json. Each explicitly states Free to use under the Unsplash License."
+  },
+  "adaptations": [
+    "Email tables/styles replaced with established web classes; every paragraph, section, source link and all five sent photographs retained exactly.",
+    "Email-only logo duplicated in website header is omitted; existing website subscribe signoff retained.",
+    "Source trivia and its answer retained without inventing an answer key. Reply-to-email poll prompt retained as static sent text; no website vote fabricated and no forms submitted.",
+    "Dec16 broadcast 27680892 remains draft, send_at/published_at null, progress 0. No Dec16 page exists; previous/next navigation now joins Dec17 and Dec19."
+  ]
+}
