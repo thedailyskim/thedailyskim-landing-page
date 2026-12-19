@@ -30,7 +30,7 @@ class Dec17SentWebSync(unittest.TestCase):
         prior=next(x for x in config["editions"] if x["url"]=="editions/2026-12-17.html")
         self.assertEqual(prior["url"],"editions/2026-12-17.html")
         self.assertEqual(prior["date"],"Thu, Dec 17")
-        self.assertEqual(config["editions"][2]["url"],"editions/2026-12-15.html")
+        self.assertEqual(config["editions"][next(i for i,x in enumerate(config["editions"]) if x["url"]=="editions/2026-12-17.html")+1]["url"],"editions/2026-12-15.html")
         self.assertEqual(len(config["editions"]),len({x["url"] for x in config["editions"]}))
         self.assertNotIn("2026-12-16.html",str(self.home))
         photo=self.receipt["cover"]["image_url"]
