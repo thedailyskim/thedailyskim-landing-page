@@ -16,7 +16,7 @@ class Dec19SentWebSync(unittest.TestCase):
         self.assertEqual(hashlib.sha256(self.raw.encode()).hexdigest(),self.receipt["source_sha256"])
         self.assertEqual("sha256:"+hashlib.sha256(re.sub(r"\s+"," ",self.raw).strip().encode()).hexdigest(),self.receipt["content_digest"])
     def test_every_paragraph_heading_source_link_and_image(self):
-        norm=lambda s:" ".join(s.replace("—","-").split())
+        norm=lambda s:" ".join(s.split())
         text=norm(self.page.main.get_text(" ",strip=True))
         for p in self.source.find_all("p"):
             self.assertIn(norm(p.get_text(" ",strip=True)),text)
