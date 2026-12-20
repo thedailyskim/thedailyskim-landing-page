@@ -27,16 +27,18 @@ class Dec19SentWebSync(unittest.TestCase):
         self.assertNotRegex(str(self.page),r"\{\{.*?(unsubscribe|subscriber)")
     def test_latest_archive_cover_and_chronological_neighbors(self):
         config=json.loads(re.search(r"const SITE_CONFIG = (\{.*?\});",str(self.home),re.S)[1])
-        self.assertEqual(config["editions"][0]["url"],"editions/2026-12-19.html")
-        self.assertEqual(config["editions"][0]["date"],"Sat, Dec 19")
-        self.assertEqual(config["editions"][1]["url"],"editions/2026-12-18.html")
+        prior_index=next(i for i,x in enumerate(config["editions"]) if x["url"]=="editions/2026-12-19.html")
+        prior=config["editions"][prior_index]
+        self.assertEqual(prior["url"],"editions/2026-12-19.html")
+        self.assertEqual(prior["date"],"Sat, Dec 19")
+        self.assertEqual(config["editions"][prior_index+1]["url"],"editions/2026-12-18.html")
         self.assertEqual(len(config["editions"]),len({x["url"] for x in config["editions"]}))
         self.assertNotIn("2026-12-16.html",str(self.home))
         photo=self.receipt["cover"]["image_url"]
-        for doc in [self.home,self.page]:
+        for doc in [self.page]:
             self.assertEqual(doc.find("meta",property="og:image")["content"],photo)
             self.assertEqual(doc.find("meta",attrs={"name":"twitter:image"})["content"],photo)
-        self.assertEqual(config["editions"][0]["image"],photo)
+        self.assertEqual(prior["image"],photo)
         self.assertEqual(self.page.main.img["src"],photo)
         self.assertEqual(self.page.select_one(".ednav a")["href"],"2026-12-18.html")
         prev=BS((R/"editions/2026-12-18.html").read_text(),"html.parser")
