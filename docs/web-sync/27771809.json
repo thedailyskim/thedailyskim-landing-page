@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27771809,
+  "status": "completed",
+  "send_at": "2026-12-21T14:00:00Z",
+  "published_at": "2026-12-21T14:00:18Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 3120,
+  "source_sha256": "0da6da095133662540d0a5caa2e83d0eeddd7825e5498e119bf9bb395719dc12",
+  "content_digest": "sha256:12110aca9129d76d3fb8bc3131ad7068ac477ba0acb7cdb0ad6eea933966a6ee",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1582719471425-ab68645ba31d?auto=format&fit=crop&w=1200&h=675&q=85",
+    "original_url": "https://unsplash.com/photos/person-holding-black-round-plate-E9Ucfek-Lp0",
+    "photographer": "National Cancer Institute",
+    "license_verified": true,
+    "evidence": "The sent original photo page and https://unsplash.com/license read in browser Dec21; screenshots and full text saved in private tds-dec21/photo-evidence.json. It explicitly states Free to use under the Unsplash License."
+  },
+  "adaptations": [
+    "Email tables/styles replaced with established web classes; every paragraph, section, source link and the sent photograph retained exactly.",
+    "Email-only logo duplicated in website header is omitted; existing website subscribe signoff retained.",
+    "Source trivia and its answer retained without inventing an answer key. Reply-to-email poll prompt retained as static sent text; no website vote fabricated and no forms submitted.",
+    "No Dec16 page exists; previous/next navigation joins Dec20 and Dec21."
+  ]
+}
