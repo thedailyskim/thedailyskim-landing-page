@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27793494,
+  "status": "completed",
+  "send_at": "2026-12-22T15:30:00Z",
+  "published_at": "2026-12-22T15:30:56Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 2003,
+  "source_sha256": "455f5bc85a15e1d247dbe37025acbc7566c3670a35869a7e0f232eca529e9c88",
+  "content_digest": "sha256:5f204f9d983c6f3926aeb108e462a61ff1517221db76e8bd07f20a0e3787da74",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1517554558809-9b4971b38f39?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/man-carrying-to-girls-on-field-of-red-petaled-flower-O-RKu3Aqnsw",
+    "photographer": "Juliane Liebermann",
+    "license_verified": true,
+    "evidence": "Original photo and Unsplash license read Dec22; full text/screenshots in private tds-dec22/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation tables/styles replaced by existing web classes. All editorial headings, paragraphs and source destinations retained. Original story-N anchors retained with website sN aliases.",
+    "Sent source has no images; added a licensed contextual family cover clearly labelled illustrative file photo.",
+    "Omitted email-only subscribed-status sentence, unsubscribe and address template; retained sent disclaimer and existing website signup/legal routes.",
+    "No poll exists in sent content; latest-page/home poll navigation retargeted to actual trivia. Trivia question and answer retained as static sent text, no votes fabricated."
+  ]
+}
