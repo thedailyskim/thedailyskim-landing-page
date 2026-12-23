@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27814313,
+  "status": "completed",
+  "send_at": "2026-12-23T14:00:00Z",
+  "published_at": "2026-12-23T14:07:51Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 2233,
+  "source_sha256": "c0e3db6e7de546ea0aeb4e4111c58bdf4337791465c98f775cd6d71bf04d66ff",
+  "content_digest": "sha256:cfd6042699ef4ba8943a2d60d7699cb478c82d00c0bee441ea750e4adba94332",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/rocket-ship-launching-during-daytime-Ptd-iTdrCJM",
+    "photographer": "SpaceX",
+    "license_verified": true,
+    "evidence": "Original photo page explicitly free under Unsplash License; original and license text/screenshots read Dec23, private tds-dec23/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation tables/styles replaced by existing web classes. All editorial headings, paragraphs and source destinations retained. Original big-read-N anchors retained with website sN aliases. Sent title paragraph promoted to website h1.",
+    "Sent source has no images; added licensed Falcon Heavy demo mission cover clearly labelled illustrative file photo, not Starship recovery.",
+    "Omitted email-only subscribed-status sentence, unsubscribe and address template; retained copyright and functional privacy/contact links, existing website signup/legal routes.",
+    "No trivia or poll exists in sent content; latest-page/home trivia navigation retargeted to actual deep dive. No invented interactions or votes."
+  ]
+}
