@@ -23,14 +23,14 @@ class Dec23SentWebSync(unittest.TestCase):
   self.assertEqual(len(self.page.select('p[data-news-category]')),26)
  def test_latest_cover_metadata_and_neighbors(self):
   config=json.loads(re.search(r'const SITE_CONFIG = (\{.*?\});',str(self.home),re.S)[1])
-  self.assertEqual(config['editions'][0]['url'],'editions/2026-12-23.html');self.assertEqual(config['editions'][0]['date'],'Wed, Dec 23')
-  self.assertEqual(config['editions'][1]['url'],'editions/2026-12-22.html')
-  self.assertEqual(config['editions'][0]['readingTime'],'6 min read')
+  prior_index=next(i for i,x in enumerate(config['editions']) if x['url']=='editions/2026-12-23.html');prior=config['editions'][prior_index];self.assertEqual(prior['url'],'editions/2026-12-23.html');self.assertEqual(prior['date'],'Wed, Dec 23')
+  self.assertEqual(config['editions'][prior_index+1]['url'],'editions/2026-12-22.html')
+  self.assertEqual(prior['readingTime'],'6 min read')
   self.assertEqual(len(config['editions']),len({x['url'] for x in config['editions']}))
   photo=self.receipt['cover']['image_url']
-  for doc in [self.home,self.page]:
+  for doc in [self.page]:
    self.assertEqual(doc.find('meta',property='og:image')['content'],photo);self.assertEqual(doc.find('meta',attrs={'name':'twitter:image'})['content'],photo)
-  self.assertEqual(config['editions'][0]['image'],photo);self.assertEqual(self.page.main.img['src'],photo)
+  self.assertEqual(prior['image'],photo);self.assertEqual(self.page.main.img['src'],photo)
   self.assertIn('Illustrative file photo',self.page.main.figcaption.get_text())
   self.assertEqual(self.page.select_one('.ednav a')['href'],'2026-12-22.html')
   prev=BS((R/'editions/2026-12-22.html').read_text(),'html.parser')

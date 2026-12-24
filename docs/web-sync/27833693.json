@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27833693,
+  "status": "completed",
+  "send_at": "2026-12-24T15:00:00Z",
+  "published_at": "2026-12-24T15:01:31Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 4204,
+  "source_sha256": "2ea98e0aa7f72a54b1ac4e09a9d5e34eafae02ee3b89fad1490bb1b31792312e",
+  "content_digest": "sha256:d9b77602baa7f13c407a70110493f8e3be86cdd525de36aec1ecbd01a6a9c092",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1702843431695-68282d907e0f?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/a-white-surfboard-sitting-on-top-of-a-metal-pole-mjKt6ReBB-I",
+    "photographer": "Evgeny Opanasenko",
+    "license_verified": true,
+    "evidence": "Original photo page explicitly free under Unsplash License; original and license text/screenshots read Dec24, private tds-dec24/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation tables/styles replaced by existing web classes. All editorial headings, paragraphs and source destinations retained. Original story-N anchors retained with website sN aliases. Source h1 and introductory paragraph retained.",
+    "Sent source has no images; added licensed Starlink terminal photo from Kyiv in 2023, clearly labelled illustrative file photo, not current operations.",
+    "Omitted email-only subscribed-status sentence, unsubscribe and address template; retained copyright and functional privacy/contact links, existing website signup/legal routes.",
+    "No trivia or poll exists in sent content; touched latest-page/home deep-dive navigation retained. No invented interactions or votes."
+  ]
+}
