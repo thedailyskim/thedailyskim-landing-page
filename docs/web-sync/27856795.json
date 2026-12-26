@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27856795,
+  "status": "completed",
+  "send_at": "2026-12-26T14:00:00Z",
+  "published_at": "2026-12-26T14:03:02Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 2484,
+  "source_sha256": "464148559e1b09376752e5afd2795c7651141e30e73451315a92e9d7b9a1ee7b",
+  "content_digest": "sha256:3fc2ef8aa0399bda6ad2e3d45ffc49beb514d6347052ccaf695ea30fb001e503",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1520032990967-5cf69235dbac?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/aerial-view-of-road-coated-snow-with-vehicle-passes-n8dCP79hrSc",
+    "photographer": "Val Vesa",
+    "license_verified": true,
+    "evidence": "Original snow photo explicitly free under Unsplash License; original and commercial license read Dec26; private tds-dec26/snow-photo-evidence.json and photo-evidence.json."
+  },
+  "adaptations": [
+    "Presentation wrapper and logo omitted; every source paragraph and source destination retained with existing web classes and semantic headings. Email contents mapped to functional story anchors. Subject used as website h1.",
+    "Added licensed snow-covered road in Cluj-Napoca, Romania (2018), clearly labelled illustrative file photo and not Winter Storm Devin.",
+    "Sent trivia answer and reply-to-email poll reproduced as text. No fabricated web voting controls, no votes/subscriptions submitted.",
+    "Dec26 follows Dec24; no Dec25 send. Sent reporting links, including generic/homepage destinations and factual claims, preserved exactly without editorial correction."
+  ]
+}
