@@ -30,3 +30,7 @@ class Dec27SentWebSync(unittest.TestCase):
  def test_actual_anchors_no_invented_interactions(self):
   for a in self.page.select('a[href^="#"]'):self.assertIsNotNone(self.page.find(id=a['href'][1:]),a['href'])
   self.assertEqual(len(self.page.select('article.story')),4);self.assertEqual(len(self.page.select('.sw-item')),4);self.assertFalse(self.page.select('#tri, #reader-poll'))
+
+ def test_switcher_count_and_direct_controls(self):
+  for d in [self.home,self.page]:
+   self.assertEqual(len(d.select('.sw-item')),4);self.assertEqual(len(d.select('.sw-dots button')),4);self.assertIn('of 4',d.select_one('.sw-label').get_text())
