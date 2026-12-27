@@ -1,0 +1,26 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27869287,
+  "status": "completed",
+  "send_at": "2026-12-27T15:00:00Z",
+  "published_at": "2026-12-27T15:03:59Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 5074,
+  "source_sha256": "c69959dc157856d8078e7602f539acc7f34eaf1215d66fb19d9d8821d16e6992",
+  "content_digest": "sha256:ba00647f84628f5f43d7be4d9991186dcfaeab5666d108a6b1927b9966b65d14",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1520032990967-5cf69235dbac?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/aerial-view-of-road-coated-snow-with-vehicle-passes-n8dCP79hrSc",
+    "photographer": "Val Vesa",
+    "license_verified": true,
+    "evidence": "Original page explicitly free under Unsplash License, commercial license read Dec27; private tds-dec27/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation styles replaced by existing web classes. All editorial headings, paragraphs, links and original story anchors retained with sN aliases.",
+    "Added licensed snow-covered road contextual file photo from Cluj-Napoca in 2018, clearly labelled not the current East Coast storm.",
+    "Omitted email-only subscribed-status sentence, unsubscribe and address template; retained disclaimer, copyright, functional privacy/contact and site signup routes.",
+    "No trivia or poll exists in sent source; touched navigation retargeted to actual deep dive. No invented interactions."
+  ]
+}
