@@ -1,0 +1,27 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27885299,
+  "status": "completed",
+  "send_at": "2026-12-28T14:00:00Z",
+  "published_at": "2026-12-28T14:01:42Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 5356,
+  "source_sha256": "57ad4a87963a0cf49baf78823487785b8e182dd1a4a3be13eabaf79272138dfa",
+  "content_digest": "sha256:582663f10a1874a98347f4daa1b5df324a13c9aff5f45b0139c50c9b7c15e4d3",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1520032990967-5cf69235dbac?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/aerial-view-of-road-coated-snow-with-vehicle-passes-n8dCP79hrSc",
+    "photographer": "Val Vesa",
+    "license_verified": true,
+    "evidence": "Original page explicitly free under Unsplash License, commercial license read Dec28; private tds-dec28/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation styles replaced by existing web classes. Every editorial paragraph, heading, trivia option and source link retained, with original story anchors plus sN aliases.",
+    "The sent HTML has no visible headline; web heading uses the exact sent subject. Homepage reading time follows the sent date line.",
+    "Added licensed contextual snow-covered road photo from Cluj-Napoca in 2018, clearly labelled not the current East Coast storm.",
+    "Omitted email-only subscribed-status sentence and invalid unsubscribe control; retained copyright, physical address and functional privacy/contact links.",
+    "Preserved sent trivia question, all four choices and exact answer under an accessible disclosure. Preserved sent poll question as text, as sent copy has no options or working response control; no invented vote."
+  ]
+}
