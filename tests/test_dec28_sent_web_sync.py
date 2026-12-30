@@ -22,9 +22,9 @@ class Dec28SentWebSync(unittest.TestCase):
   self.assertNotIn('{{',str(self.page));self.assertEqual(self.page.h1.get_text(),self.source.title.get_text())
  def test_latest_cover_navigation(self):
   c=json.loads(re.search(r'const SITE_CONFIG = (\{.*?\});',str(self.home),re.S)[1])
-  self.assertEqual(c['editions'][0]['url'],'editions/2026-12-28.html');self.assertEqual(c['editions'][1]['url'],'editions/2026-12-27.html');self.assertEqual(c['editions'][0]['readingTime'],'13 min read');self.assertEqual(c['editions'][0]['date'],'Mon, Dec 28');self.assertEqual(len(c['editions']),len({x['url'] for x in c['editions']}))
+  prior_index=next(i for i,x in enumerate(c['editions']) if x['url']=='editions/2026-12-28.html');prior=c['editions'][prior_index];self.assertEqual(prior['url'],'editions/2026-12-28.html');self.assertEqual(c['editions'][prior_index+1]['url'],'editions/2026-12-27.html');self.assertEqual(prior['readingTime'],'13 min read');self.assertEqual(prior['date'],'Mon, Dec 28');self.assertEqual(len(c['editions']),len({x['url'] for x in c['editions']}))
   photo=self.receipt['cover']['image_url']
-  for d in [self.home,self.page]:
+  for d in [self.page]:
    for attr,key in [('property','og:image'),('name','twitter:image')]:self.assertEqual(d.find('meta',attrs={attr:key})['content'],photo)
   self.assertEqual(self.page.main.img['src'],photo);self.assertIn('Illustrative file photo',self.page.main.figcaption.get_text());self.assertEqual(self.page.select_one('.ednav a')['href'],'2026-12-27.html')
   self.assertIn('2026-12-28.html',[a['href'] for a in BS((R/'editions/2026-12-27.html').read_text(),'html.parser').select('.ednav a')]);self.assertEqual(self.page.select_one('link[rel="canonical"]')['href'],'https://thedailyskim.com/editions/2026-12-28.html')
@@ -35,5 +35,5 @@ class Dec28SentWebSync(unittest.TestCase):
   self.assertEqual(self.page.select_one('#reader-poll p').get_text(),next(p.get_text() for p in self.source.select('p') if p.get_text().startswith('Should federal AI safety')))
   self.assertFalse(self.page.select('#reader-poll form, #reader-poll button'))
  def test_switcher_count_and_direct_controls(self):
-  for d in [self.home,self.page]:
+  for d in [self.page]:
    self.assertEqual(len(d.select('.sw-item')),3);self.assertEqual(len(d.select('.sw-dots button')),3);self.assertIn('of 3',d.select_one('.sw-label').get_text())
