@@ -1,0 +1,27 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27937444,
+  "status": "completed",
+  "send_at": "2026-12-30T14:00:00Z",
+  "published_at": "2026-12-30T14:04:11Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 3254,
+  "source_sha256": "dd820845645ca01c8309324e2438367685c0c75c608e7321643f98b58e281fff",
+  "content_digest": "sha256:555fdd9dd685abb9e82aaeaad15e9373d4cccd08158568770d5f68efec285a9b",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1680595847833-70a0d9d3f3f8?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/a-blue-and-white-flag-flying-in-front-of-a-brick-building-V6cYdnqD2jE",
+    "photographer": "Vladislav Vedenskii",
+    "license_verified": true,
+    "evidence": "Original page explicitly free under Unsplash License, commercial license read Dec30; private tds-dec30/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation styles replaced by existing web classes. Every editorial paragraph, heading, trivia option and source link retained, with original story anchors plus sN aliases.",
+    "The sent HTML has no visible headline; web heading uses the exact sent subject. Homepage reading time follows the sent date line.",
+    "Added licensed contextual Finnish flag photo in Helsinki from 2023, clearly labelled not the reported airspace incident.",
+    "Omitted email-only subscribed-status sentence and invalid unsubscribe control; retained copyright, physical address and functional privacy/contact links.",
+    "Preserved sent trivia question, all four choices and exact answer under an accessible disclosure. Preserved sent poll question as text, and Yes / No options as text, as sent copy has no working response control; no invented vote."
+  ]
+}
