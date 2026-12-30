@@ -41,3 +41,7 @@ class Dec30SentWebSync(unittest.TestCase):
  def test_no_visible_raw_news_urls(self):
   for a in self.page.main.select('a[href^="http"]'):
    self.assertFalse(re.match(r'https?://',a.get_text(strip=True)),a)
+
+ def test_toc_has_no_double_numbers(self):
+  for a in self.page.select(".toc a"):
+   self.assertFalse(re.match(r"[0-9]+[.]",a.get_text(strip=True)))
