@@ -1,0 +1,27 @@
+{
+  "provider": "Kit",
+  "account_id": 3015629,
+  "broadcast_id": 27958599,
+  "status": "completed",
+  "send_at": "2026-12-31T14:00:00Z",
+  "published_at": "2026-12-31T14:04:19Z",
+  "stats_status": "completed",
+  "progress": 100,
+  "recipients": 3625,
+  "source_sha256": "93c55b60bffae390491dc65e9dc0c5ffa5fcf2b40be0df1c46a8ddeef99626a2",
+  "content_digest": "sha256:04e56bb628beeaeb565bff377a690e1a598257a90b99f89f49e94e57a8951875",
+  "cover": {
+    "image_url": "https://images.unsplash.com/photo-1584098180552-52082cd36982?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/pink-convertible-car-parked-near-beige-concrete-building-during-daytime-E5oWakkGt-8",
+    "photographer": "Florian Wehde",
+    "license_verified": true,
+    "evidence": "Original page explicitly free under Unsplash License, commercial license read Dec31; private tds-dec31/photo-evidence.json."
+  },
+  "adaptations": [
+    "Email presentation styles replaced by existing web classes. Every editorial paragraph, heading, trivia option and source link retained, with original story anchors plus sN aliases.",
+    "The sent HTML has no visible headline; web heading uses the exact sent subject. Homepage reading time follows the sent date line.",
+    "Added licensed contextual Havana photo from 2020, clearly labelled not the reported airstrikes.",
+    "Omitted email-only subscribed-status sentence and invalid unsubscribe control; retained copyright, physical address and functional privacy/contact links.",
+    "Preserved sent trivia question, all four choices and exact answer under an accessible disclosure. Preserved sent poll question as text, as text, as sent copy has no options or working response control; no invented vote."
+  ]
+}
